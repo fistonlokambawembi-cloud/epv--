@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Inscription</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js"></script>
+</head>
+<body>
+
+<header>
+<h1>Inscription des membres</h1>
+</header>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="inscription.html">Inscription</a>
+<a href="verification.html">Vérification</a>
+<a href="membres.html">Membres</a>
+<a href="contact.html">Contact</a>
+</nav>
+
+<section>
+
+<form onsubmit="generateID(event)">
+<input type="text" id="nom" placeholder="Nom complet" required>
+<input type="date" required>
+<select required>
+<option value="">Sexe</option>
+<option>Homme</option>
+<option>Femme</option>
+</select>
+<input type="text" placeholder="Adresse" required>
+<button type="submit">Créer Identification</button>
+</form>
+
+<h3 id="result"></h3>
+
+</section>
+
+<footer>
+© 2026 EPV/ADEL Lokamba Wembi
+</footer>
+
+</body>
+</html>
